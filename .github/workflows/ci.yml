@@ -71,5 +71,8 @@ jobs:
           name: build-dir
           path: build
 
+      - name: Fix executable permissions
+        run: chmod +x build/testsidemade
+
       - name: Run tests
         run: ctest --test-dir build --output-on-failure
